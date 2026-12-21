@@ -1,3 +1,7 @@
+### V1.4.3
+
+- Add Appearance → Share your site. Administrators can use a private code on the Colorlib form to submit, check or withdraw their site. WordPress sends nothing automatically.
+
 ### V1.4.2
 	- Fixed a fatal error on single posts by an author who has a biography.
 	  template-parts/author-info.php called a class removed in 2021, so every

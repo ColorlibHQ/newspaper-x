@@ -6,7 +6,7 @@ Tags: translation-ready, custom-background, theme-options, custom-menu, post-for
 Requires at least: 5.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.4.2
+Stable tag: 1.4.3
 
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -27,6 +27,9 @@ Magazine WordPress theme.
 Theme can be translated directly on https://translate.wordpress.org/projects/wp-themes/newspaper-x without relying on the .po file. All the translatable strings are pulled automatically. For more info please check this link https://make.wordpress.org/polyglots/handbook/tools/glotpress-translate-wordpress-org/
 
 == Changelog ==
+
+= 1.4.3 =
+* Add Appearance → Share your site. Administrators can use a private code on the Colorlib form to submit, check or withdraw their site. WordPress sends nothing automatically.
 
 * See [changelog.txt](https://github.com/MachoThemes/newspaper-x/blob/master/changelog.txt) for previous versions.
 
