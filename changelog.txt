@@ -1,0 +1,122 @@
+### V1.4.2
+	- Fixed a fatal error on single posts by an author who has a biography.
+	  template-parts/author-info.php called a class removed in 2021, so every
+	  such post stopped with "Class Newspaper_X_Profile_Fields not found". The
+	  author box now lists the contact methods the site already has, and a
+	  site without any shows the box without social links.
+	- Removed KB Support from the recommended plugins. WordPress.org closed it
+	  on 2025-04-03 over a security issue. Any closed plugin is now skipped
+	  rather than shown as a blank card.
+	- The Recommended Plugins tab fetches all plugins in one request instead
+	  of one per plugin, and no longer caches a failed lookup for half an hour.
+	- The Install button sits inside its plugin card, and plugin names are no
+	  longer truncated to a few characters.
+	- Author archives reached by ID (?author=1) no longer log a PHP warning.
+
+### V1.4.1
+	Fixes found while testing 1.4.0 against the theme's own demo content.
+
+	- The Layout A widget stacked its posts into a column of full-width blocks
+	  instead of laying them across the row. Rebuilding the stylesheet on Dart
+	  Sass changed the order two rules came out in, and a base width overrode
+	  every breakpoint.
+	- The top bar wrapped onto a second row, doubling in height, once a site had
+	  more than about five social links. The row is a flex line from the large
+	  breakpoint up, so the search form and the icons stay on one line whatever
+	  the count.
+	- A news ticker headline could show a one pixel sliver of the next headline
+	  beside it.
+	- The welcome screen loaded its translations before init, which WordPress 6.7
+	  and later warn about and which leaves those strings untranslated.
+	- Removed the last references to the retired Epsilon framework: a require for
+	  a control class in a directory that no longer exists, and two CSS class
+	  names on the welcome screen.
+
+### V1.4.0
+	Security
+	- newspaper_x_get_attachment_image and newspaper_x_dismiss_required_action were
+	  registered for logged-out visitors. Both now require a nonce and the
+	  edit_theme_options capability.
+	- The contact widget printed its phone, email and address into href attributes
+	  unescaped.
+	- Colour settings are re-validated where they are printed, not only on the way in.
+
+	Compatibility
+	- Font Awesome 4.6.2 replaced with 7.3.1, subsetted to the 47 glyphs the theme
+	  renders: 7.4KB of woff2 rather than 254KB. Load the full set with
+	  add_filter( 'newspaper_x_full_fontawesome', '__return_true' ).
+	- Bootstrap updated to 3.4.1, which fixes CVE-2019-8331. Bootstrap's JavaScript
+	  is no longer loaded; the theme never used it.
+	- Owl Carousel updated to 2.3.4.
+	- The Epsilon framework is removed. Its Customizer controls are replaced by
+	  native WP_Customize_Control subclasses.
+	- PHP 8.5: case statements terminated with a semicolon, and a dynamic property
+	  on the breadcrumbs class.
+	- WordPress 6.7: translations are no longer loaded before init.
+	- The calendar widget styled #prev and #next, which WordPress replaced in 4.9.
+
+	Fixes
+	- The welcome screen's "Set automatically" button verified the wrong nonce and
+	  answered -1 instead of setting the pages.
+	- The font-size mixin resolved rem against a 16px root while Bootstrap sets 10px,
+	  so code blocks, the skip link and the mobile menu icon all rendered at 62.5%
+	  of their intended size.
+	- The contact widget was styled only inside the footer and rendered as a bare
+	  list of links anywhere else. It also used a fixed element id, so two copies
+	  collided.
+	- Removed a render-blocking request that sent every visitor's user agent to
+	  api.wordpress.org over plain HTTP to detect Internet Explorer.
+
+	Housekeeping
+	- Internet Explorer support dropped.
+	- Build tooling replaced: Dart Sass, PostCSS and Autoprefixer in place of
+	  Grunt 0.4, webpack 2, Babel 6 and node-sass 4.
+	- jquery.sticky.js removed; nothing enqueued it.
+
+### V1.3.5
+	- Update from wpchill fork
+	- version update
+
+### V1.3.4 
+	- Improved : Escaping 	
+
+### V1.3.2
+	- Compatibility with jQuery 3.0
+
+### V1.3.1
+	- Updated list of recommended plugins
+	- Improved accesibility with keyboard navigation
+
+### V1.3.0
+	- Fixes an issue with tags not displaying all posts on archive pages
+	- Fixes an issue with homepage widgets loading small resolution images
+	- Fixes an issue where the links on archive pages were not working
+
+### V1.2.9
+	- Fixes issues from the review team themes.trac.wordpress.org/ticket/34644#comment:47
+
+### V1.2.8
+	- (DROP CAPS) - first-letter pseudo-selector was not working correctly on chrome
+	- Various bug fixes
+
+### V1.1.5
+	- Fixes issues from the review team themes.trac.wordpress.org/ticket/34644#comment:38
+	- Fixes issues from the review team https://themes.trac.wordpress.org/ticket/34644#comment:42
+
+### V1.1.2
+	 - Escaped where needed
+	 - Newspaper-x-bootstrap enqueue handler changed to bootstrap
+	 - Updated licenses
+	 - Removed banner widget
+	 - Posts widget merged
+	 - Footer credits are now translatable.
+
+### V1.1.1
+	- Various bug fixes https://themes.trac.wordpress.org/ticket/34644#comment:15
+
+### V1.1.0
+	- Various bug fixes https://themes.trac.wordpress.org/ticket/34644#comment:9
+	- Theme structure re-done
+
+### V1.0.0
+- Initial release
