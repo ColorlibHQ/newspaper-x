@@ -1,6 +1,6 @@
-### V1.4.3
-
-- Add Appearance → Share your site. Administrators can use a private code on the Colorlib form to submit, check or withdraw their site. WordPress sends nothing automatically.
+### V1.4.4
+	- Fix author links in news widgets and keep sticky posts from repeating across modules.
+	- Reduce database work for widgets and restore the current post after the ticker and related stories.
 
 ### V1.4.2
 	- Fixed a fatal error on single posts by an author who has a biography.

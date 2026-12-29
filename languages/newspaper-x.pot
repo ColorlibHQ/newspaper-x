@@ -1,28 +1,43 @@
-# Copyright (C) 2017 Colorlib
-# This file is distributed under the GNU General Public License v2 or later.
+# Copyright (C) 2026 Colorlib
+# This file is distributed under the GNU General Public License v3 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Newspaper X 1.4.3\n"
-"Report-Msgid-Bugs-To: https://www.colorlib.com/\n"
-"POT-Creation-Date: 2017-01-10 13:26:34+00:00\n"
+"Project-Id-Version: Newspaper X 1.4.4\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/newspaper-x\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"PO-Revision-Date: 2017-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Colorlib <office@colorlib.com>\n"
-"Language-Team: Colorlib <office@colorlib.com>\n"
-"X-Generator: grunt-wp-i18n 0.5.4\n"
-"X-Poedit-KeywordsList: "
-"__;_e;_x:1,2c;_ex:1,2c;_n:1,2;_nx:1,2,4c;_n_noop:1,2;_nx_noop:1,2,3c;esc_"
-"attr__;esc_html__;esc_attr_e;esc_html_e;esc_attr_x:1,2c;esc_html_x:1,2c;\n"
-"Language: en\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Poedit-Country: United States\n"
-"X-Poedit-SourceCharset: UTF-8\n"
-"X-Poedit-Basepath: ../\n"
-"X-Poedit-SearchPath-0: .\n"
-"X-Poedit-Bookmarks: \n"
-"X-Textdomain-Support: yes\n"
+"POT-Creation-Date: 2026-12-29T13:56:08+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: newspaper-x\n"
+
+#. Theme Name of the theme
+#: style.css
+msgid "Newspaper X"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://colorlib.com/wp/themes/newspaper-x/"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "When it comes to WordPress themes for magazines, users have certain expectations. The perfect theme should be fast, easy to customize, secure, and eye-grabbing. Clean but dazzling, Newspaper X meets even the highest demands. If you were looking for a news theme to help you create a unique and recognizable brand image, look no more."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "Colorlib"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://colorlib.com"
+msgstr ""
 
 #: 404.php:18
 msgid "Oops! That page can&rsquo;t be found."
@@ -32,31 +47,27 @@ msgstr ""
 msgid "It looks like nothing was found at this location. Maybe try a better search?"
 msgstr ""
 
-#: archive.php:127
-msgid "prev"
-msgstr ""
-
-#: archive.php:128
-msgid "next"
-msgstr ""
-
-#: comments.php:29 inc/class-newspaper-x-helper.php:76
+#: comments.php:33
+#: inc/helpers/class-newspaper-x-helper.php:155
 msgid "Comments"
 msgstr ""
 
-#: comments.php:35 comments.php:58
+#: comments.php:39
+#: comments.php:62
 msgid "Comment navigation"
 msgstr ""
 
-#: comments.php:39 comments.php:62
+#: comments.php:43
+#: comments.php:66
 msgid "Older Comments"
 msgstr ""
 
-#: comments.php:40 comments.php:63
+#: comments.php:44
+#: comments.php:67
 msgid "Newer Comments"
 msgstr ""
 
-#: comments.php:76
+#: comments.php:79
 msgid "Comments are closed."
 msgstr ""
 
@@ -65,212 +76,78 @@ msgid "Go Up"
 msgstr ""
 
 #: footer.php:42
-msgid "&copy; %s <a href=\"%s\">Newspaper X. All rights reserved.</a>"
+#, php-format
+msgid "&copy; %1$s Newspaper-X a theme by <a href=\"%2$s\">Colorlib</a>"
 msgstr ""
 
-#: header.php:97
+#: header.php:98
 msgid "Add a menu"
 msgstr ""
 
-#: header.php:101
-#: inc/components/breadcrumbs/class-newspaper-x-breadcrumbs.php:78
+#: header.php:102
+#: inc/libraries/class-newspaper-x-breadcrumbs.php:88
 msgid "Home"
 msgstr ""
 
-#: inc/admin/welcome-screen/sections/actions-required.php:54
-#: inc/admin/welcome-screen/sections/recommended-plugins.php:23
-msgid "Install"
+#: inc/class-newspaper-x.php:151
+msgid "Download theme sample data"
 msgstr ""
 
-#: inc/admin/welcome-screen/sections/actions-required.php:58
-#: inc/admin/welcome-screen/sections/recommended-plugins.php:27
-msgid "Activate"
+#: inc/class-newspaper-x.php:152
+msgid "Head over to our website and download the sample content data."
 msgstr ""
 
-#: inc/admin/welcome-screen/sections/actions-required.php:62
-#: inc/admin/welcome-screen/sections/recommended-plugins.php:31
-msgid "Deactivate"
+#: inc/class-newspaper-x.php:153
+msgid "Posts"
 msgstr ""
 
-#: inc/admin/welcome-screen/sections/actions-required.php:82
-#: inc/admin/welcome-screen/welcome-screen.php:152
-msgid "Hooray! There are no required actions for you right now."
+#: inc/class-newspaper-x.php:154
+msgid "Widgets"
 msgstr ""
 
-#: inc/admin/welcome-screen/sections/getting-started.php:11
-msgid "Step 1 - Implement recommended actions"
+#: inc/class-newspaper-x.php:159
+msgid "Import Sample Data"
 msgstr ""
 
-#: inc/admin/welcome-screen/sections/getting-started.php:12
-msgid ""
-"We've compiled a list of steps for you, to take make sure the experience "
-"you'll have using one of our products is very easy to follow."
+#: inc/class-newspaper-x.php:160
+msgid "Import Posts"
 msgstr ""
 
-#: inc/admin/welcome-screen/sections/getting-started.php:15
-msgid "No recommended actions left to perform"
+#: inc/class-newspaper-x.php:161
+msgid "Import Widgets"
 msgstr ""
 
-#: inc/admin/welcome-screen/sections/getting-started.php:18
-msgid "Check recommended actions"
+#: inc/class-newspaper-x.php:166
+msgid "Set front page to static"
 msgstr ""
 
-#: inc/admin/welcome-screen/sections/getting-started.php:24
-msgid "Step 2 - Check our documentation"
+#: inc/class-newspaper-x.php:167
+msgid "If you just installed Newspaper X, and are not able to see the front-page demo, you need to go to Settings -> Reading , Front page displays and select \"Static Page\"."
 msgstr ""
 
-#: inc/admin/welcome-screen/sections/getting-started.php:25
-msgid ""
-"Even if you're a long-time WordPress user, we still believe you should give "
-"our documentation a very quick Read."
+#: inc/class-newspaper-x.php:168
+msgid "Set manually"
 msgstr ""
 
-#: inc/admin/welcome-screen/sections/getting-started.php:28
-msgid "Full documentation"
+#: inc/class-newspaper-x.php:168
+msgid "Set automatically"
 msgstr ""
 
-#: inc/admin/welcome-screen/sections/getting-started.php:33
-msgid "Step 3 - Customize everything"
+#: inc/class-newspaper-x.php:312
+msgid "Primary"
 msgstr ""
 
-#: inc/admin/welcome-screen/sections/getting-started.php:34
-msgid ""
-"Using the WordPress Customizer you can easily customize every aspect of the "
-"theme."
+#: inc/class-newspaper-x.php:313
+#: inc/customizer/settings/general/sections.php:14
+msgid "Footer"
 msgstr ""
 
-#: inc/admin/welcome-screen/sections/getting-started.php:36
-msgid "Go to Customizer"
+#: inc/class-newspaper-x.php:314
+msgid "Top Social"
 msgstr ""
 
-#: inc/admin/welcome-screen/sections/recommended-plugins.php:38
-msgid "Recommended"
-msgstr ""
-
-#: inc/admin/welcome-screen/sections/recommended-plugins.php:42
-msgid "Version:"
-msgstr ""
-
-#: inc/admin/welcome-screen/sections/support.php:4
-#: inc/admin/welcome-screen/sections/support.php:9
-msgid "Contact Support"
-msgstr ""
-
-#: inc/admin/welcome-screen/sections/support.php:6
-msgid ""
-"We offer excellent support through our advanced ticketing system. Make sure "
-"to register your purchase before contacting support!"
-msgstr ""
-
-#: inc/admin/welcome-screen/sections/support.php:14
-msgid "Documentation"
-msgstr ""
-
-#: inc/admin/welcome-screen/sections/support.php:16
-msgid ""
-"This is the place to go to reference different aspects of the theme. Our "
-"online documentation is an incredible resource for learning the ins and "
-"outs of using Newspaper X."
-msgstr ""
-
-#: inc/admin/welcome-screen/sections/support.php:19
-msgid "See our full documentation"
-msgstr ""
-
-#: inc/admin/welcome-screen/sections/support.php:24
-#: inc/admin/welcome-screen/welcome-screen.php:395
-msgid "Changelog"
-msgstr ""
-
-#: inc/admin/welcome-screen/sections/support.php:26
-msgid ""
-"Want to get the gist on the latest theme changes? Just consult our "
-"changelog below to get a taste of the recent fixes and features implemented."
-msgstr ""
-
-#: inc/admin/welcome-screen/sections/support.php:29
-msgid "See changelog"
-msgstr ""
-
-#: inc/admin/welcome-screen/welcome-screen.php:131
-msgid ""
-"Welcome! Thank you for choosing Newspaper X! To fully take advantage of the "
-"best our theme can offer please make sure you visit our %swelcome page%s."
-msgstr ""
-
-#: inc/admin/welcome-screen/welcome-screen.php:133
-msgid "Get started with Newspaper X"
-msgstr ""
-
-#: inc/admin/welcome-screen/welcome-screen.php:171
-msgid "View Theme Info"
-msgstr ""
-
-#: inc/admin/welcome-screen/welcome-screen.php:376
-msgid "Welcome to Newspaper X! - Version "
-msgstr ""
-
-#: inc/admin/welcome-screen/welcome-screen.php:379
-msgid ""
-"Newspaper X is now installed and ready to use! Get ready to build something "
-"beautiful. We hope you enjoy it! We want to make sure you have the best "
-"experience using Newspaper X and that is why we gathered here all the "
-"necessary information for you. We hope you will enjoy using Newspaper X, as "
-"much as we enjoy creating great products."
-msgstr ""
-
-#: inc/admin/welcome-screen/welcome-screen.php:386
-msgid "Getting Started"
-msgstr ""
-
-#: inc/admin/welcome-screen/welcome-screen.php:388
-msgid "Recommended Actions"
-msgstr ""
-
-#: inc/admin/welcome-screen/welcome-screen.php:391
-msgid "Recommended Plugins"
-msgstr ""
-
-#: inc/admin/welcome-screen/welcome-screen.php:393
-msgid "Support"
-msgstr ""
-
-#: inc/components/breadcrumbs/class-newspaper-x-breadcrumbs.php:79
-msgid "Tag:"
-msgstr ""
-
-#: inc/components/breadcrumbs/class-newspaper-x-breadcrumbs.php:80
-msgid "Search:"
-msgstr ""
-
-#: inc/components/breadcrumbs/class-newspaper-x-breadcrumbs.php:81
-msgid "404 - Page not Found"
-msgstr ""
-
-#: inc/components/breadcrumbs/class-newspaper-x-breadcrumbs.php:97
-msgid "Home "
-msgstr ""
-
-#: inc/components/related-posts/class-newspaper-x-related-posts.php:157
-msgid "Related posts "
-msgstr ""
-
-#: inc/customizer/epsilon-framework/control-epsilon-upsell.php:14
-msgid "Hello"
-msgstr ""
-
-#: inc/customizer/epsilon-framework/control-epsilon-upsell.php:15
-msgid "Pro"
-msgstr ""
-
-#: inc/customizer/register_settings.php:69
-msgid "Company name in text format below"
-msgstr ""
-
-#: inc/customizer/register_settings.php:74
-msgid ""
-"The image logo, if set, will override the text logo. You can not have both "
-"at the same time. A tagline can be displayed under the text logo."
+#: inc/customizer/class-newspaper-x-customizer.php:105
+msgid "The image logo, if set, will override the text logo. You can not have both at the same time. A tagline can be displayed under the text logo."
 msgstr ""
 
 #: inc/customizer/settings/banners/controls.php:12
@@ -326,9 +203,7 @@ msgid "AdSense Code:"
 msgstr ""
 
 #: inc/customizer/settings/banners/controls.php:109
-msgid ""
-"Add the code you retrieved from your AdSense account. You only need to "
-"insert the <ins> tag."
+msgid "Add the code you retrieved from your AdSense account. You only need to insert the <ins> tag."
 msgstr ""
 
 #: inc/customizer/settings/banners/sections.php:6
@@ -339,83 +214,91 @@ msgstr ""
 msgid "Top Bar Section"
 msgstr ""
 
+#: inc/customizer/settings/general/controls.php:13
+msgid "Enable a top bar section"
+msgstr ""
+
 #: inc/customizer/settings/general/controls.php:27
 msgid "Search form"
 msgstr ""
 
-#: inc/customizer/settings/general/controls.php:42
+#: inc/customizer/settings/general/controls.php:28
+msgid "Toggle the display of the search icon and functionality in the main navigation menu."
+msgstr ""
+
+#: inc/customizer/settings/general/controls.php:43
 msgid "News ticker"
 msgstr ""
 
 #: inc/customizer/settings/general/controls.php:56
+msgid "Header background"
+msgstr ""
+
+#: inc/customizer/settings/general/controls.php:71
 msgid "Breadcrumbs"
 msgstr ""
 
-#: inc/customizer/settings/general/controls.php:74
-msgid "Show post category in breadcrumbs"
-msgstr ""
-
-#: inc/customizer/settings/general/controls.php:88
+#: inc/customizer/settings/general/controls.php:84
 msgid "One Column"
 msgstr ""
 
-#: inc/customizer/settings/general/controls.php:89
+#: inc/customizer/settings/general/controls.php:85
 msgid "Two Columns"
 msgstr ""
 
-#: inc/customizer/settings/general/controls.php:90
+#: inc/customizer/settings/general/controls.php:86
 msgid "Three Columns"
 msgstr ""
 
-#: inc/customizer/settings/general/controls.php:91
+#: inc/customizer/settings/general/controls.php:87
 msgid "Four Columns"
 msgstr ""
 
-#: inc/customizer/settings/general/controls.php:93
+#: inc/customizer/settings/general/controls.php:89
 msgid "Footer Columns"
 msgstr ""
 
-#: inc/customizer/settings/general/controls.php:94
+#: inc/customizer/settings/general/controls.php:90
 msgid "Select how many columns should the footer display."
 msgstr ""
 
-#: inc/customizer/settings/general/controls.php:106
+#: inc/customizer/settings/general/controls.php:102
 msgid "Copyright footer bar"
 msgstr ""
 
-#: inc/customizer/settings/general/controls.php:117
+#: inc/customizer/settings/general/controls.php:113
 msgid "Copyright Text"
 msgstr ""
 
-#: inc/customizer/settings/general/controls.php:129
+#: inc/customizer/settings/general/controls.php:125
 msgid "Go Top Button"
 msgstr ""
 
-#: inc/customizer/settings/general/controls.php:145
+#: inc/customizer/settings/general/controls.php:141
 msgid "Author info section"
 msgstr ""
 
-#: inc/customizer/settings/general/controls.php:159
+#: inc/customizer/settings/general/controls.php:155
 msgid "Related Posts Section"
 msgstr ""
 
-#: inc/customizer/settings/general/controls.php:173
+#: inc/customizer/settings/general/controls.php:169
 msgid "Autoplay related carousel"
 msgstr ""
 
-#: inc/customizer/settings/general/controls.php:185
+#: inc/customizer/settings/general/controls.php:182
 msgid "How many blog posts to display in the carousel at once?"
 msgstr ""
 
-#: inc/customizer/settings/general/controls.php:186
+#: inc/customizer/settings/general/controls.php:183
 msgid "No more than 4 posts at once;"
 msgstr ""
 
-#: inc/customizer/settings/general/controls.php:207
+#: inc/customizer/settings/general/controls.php:205
 msgid "Posts title in the carousel"
 msgstr ""
 
-#: inc/customizer/settings/general/controls.php:221
+#: inc/customizer/settings/general/controls.php:220
 msgid "Posts date in the carousel"
 msgstr ""
 
@@ -427,260 +310,538 @@ msgstr ""
 msgid "General"
 msgstr ""
 
-#: inc/customizer/settings/general/sections.php:14
-msgid "Footer"
-msgstr ""
-
 #: inc/customizer/settings/general/sections.php:22
 msgid "Blog Settings"
 msgstr ""
 
-#: inc/customizer/settings/recent-post-module/controls.php:20
-msgid "Categories"
+#: inc/libraries/class-newspaper-x-breadcrumbs.php:85
+msgid "/"
 msgstr ""
 
-#: inc/customizer/settings/recent-post-module/controls.php:34
-msgid "Ascending"
+#: inc/libraries/class-newspaper-x-breadcrumbs.php:89
+msgid "Tag:"
 msgstr ""
 
-#: inc/customizer/settings/recent-post-module/controls.php:35
-msgid "Descending"
+#: inc/libraries/class-newspaper-x-breadcrumbs.php:90
+msgid "Search:"
 msgstr ""
 
-#: inc/customizer/settings/recent-post-module/controls.php:37
-msgid "Ordering"
+#: inc/libraries/class-newspaper-x-breadcrumbs.php:91
+msgid "404 - Page not Found"
 msgstr ""
 
-#: inc/customizer/settings/recent-post-module/controls.php:49
-msgid "By Date"
+#: inc/libraries/class-newspaper-x-breadcrumbs.php:107
+msgid "Home "
 msgstr ""
 
-#: inc/customizer/settings/recent-post-module/controls.php:50
-msgid "By Title"
+#: inc/libraries/class-newspaper-x-hooks.php:253
+msgid "Leave a reply"
 msgstr ""
 
-#: inc/customizer/settings/recent-post-module/controls.php:51
-msgid "By Comment Count"
+#: inc/libraries/class-newspaper-x-hooks.php:254
+msgid "Submit"
 msgstr ""
 
-#: inc/customizer/settings/recent-post-module/controls.php:52
-msgid "Random"
+#: inc/libraries/class-newspaper-x-hooks.php:255
+msgid "Your email address will not be published. Required fields are marked *"
 msgstr ""
 
-#: inc/customizer/settings/recent-post-module/controls.php:54
-msgid "Order By"
+#: inc/libraries/class-newspaper-x-hooks.php:256
+msgid "Comment"
 msgstr ""
 
-#: inc/customizer/settings/recent-post-module/sections.php:7
-msgid "Recent Post Module"
+#: inc/libraries/class-newspaper-x-hooks.php:260
+msgid "Name"
 msgstr ""
 
-#: inc/extras.php:268
-msgid "Leave Comment"
+#: inc/libraries/class-newspaper-x-hooks.php:264
+#: inc/libraries/widgets/widget-newspaper-x-contact-us/class-widget-newspaper-x-contact-us.php:92
+msgid "Email"
 msgstr ""
 
-#: inc/notify-system-checks.php:167 inc/notify-system-checks.php:175
-msgid "Install: Widget Importer Exporter Plugin"
+#: inc/libraries/class-newspaper-x-hooks.php:269
+msgid "Website"
 msgstr ""
 
-#: inc/notify-system-checks.php:172
-msgid "Activate: Widget Importer Exporter Plugin"
-msgstr ""
-
-#: inc/notify-system-checks.php:181 inc/notify-system-checks.php:189
-msgid "Install: WordPress Importer"
-msgstr ""
-
-#: inc/notify-system-checks.php:186
-msgid "Activate: WordPress Importer"
-msgstr ""
-
-#: inc/notify-system-checks.php:199 inc/notify-system-checks.php:207
-msgid "Please install the WordPress Importer to create the demo content."
-msgstr ""
-
-#: inc/notify-system-checks.php:204
-msgid "Please activate the WordPress Importer to create the demo content."
-msgstr ""
-
-#: inc/notify-system-checks.php:213 inc/notify-system-checks.php:221
-msgid ""
-"Please install this plugin to regenerate your images using our custom image "
-"sizes."
-msgstr ""
-
-#: inc/notify-system-checks.php:218
-msgid ""
-"Please activate this plugin and regenerate your images using our custom "
-"image sizes."
-msgstr ""
-
-#: inc/notify-system-checks.php:228 inc/notify-system-checks.php:236
-msgid "Please install the WordPress widget importer to create the demo content"
-msgstr ""
-
-#: inc/notify-system-checks.php:233
-msgid "Please activate the WordPress Widget Importer to create the demo content."
-msgstr ""
-
-#: inc/sidebars.php:8
-msgid "Blog Sidebar"
-msgstr ""
-
-#: inc/sidebars.php:9
-msgid ""
-"This is the blog sidebar. If you've set a posts page under Settings -> "
-"Reading, that's where your sidebar will be showing up"
-msgstr ""
-
-#: inc/sidebars.php:19
-msgid "Homepage - Content area"
-msgstr ""
-
-#: inc/sidebars.php:20
-msgid "The sidebar holds the entire homepage content."
-msgstr ""
-
-#: inc/sidebars.php:30
-msgid "Homepage - After Content area"
-msgstr ""
-
-#: inc/sidebars.php:31
-msgid "The sidebar holds homepage content."
-msgstr ""
-
-#: inc/sidebars.php:41
-msgid "Footer 1"
-msgstr ""
-
-#: inc/sidebars.php:42 inc/sidebars.php:52 inc/sidebars.php:62
-#: inc/sidebars.php:72
-msgid ""
-"This is your footer sidebar. By default, we've defined a maximum of 4 "
-"sidebars but if you want to use less make sure you change the settings in: "
-"Footer -> Footer columns."
-msgstr ""
-
-#: inc/sidebars.php:51
-msgid "Footer 2"
-msgstr ""
-
-#: inc/sidebars.php:61
-msgid "Footer 3"
-msgstr ""
-
-#: inc/sidebars.php:71
-msgid "Footer 4"
-msgstr ""
-
-#: inc/sidebars.php:81
-msgid "After Footer"
-msgstr ""
-
-#: inc/sidebars.php:82
-msgid "This is a footer sidebar."
-msgstr ""
-
-#: inc/template-tags.php:18
-msgid ", "
-msgstr ""
-
-#: inc/template-tags.php:42
+#: inc/libraries/class-newspaper-x-hooks.php:289
 msgid "TAGS: "
 msgstr ""
 
-#: inc/theme-setup.php:33
-msgid "Primary"
+#: inc/libraries/class-newspaper-x-notify-system.php:151
+#: inc/libraries/class-newspaper-x-notify-system.php:159
+msgid "Install: Widget Importer Exporter Plugin"
 msgstr ""
 
-#: inc/theme-setup.php:34
-msgid "Top Header"
+#: inc/libraries/class-newspaper-x-notify-system.php:156
+msgid "Activate: Widget Importer Exporter Plugin"
 msgstr ""
 
-#: inc/theme-setup.php:35
-msgid "Top Social"
+#: inc/libraries/class-newspaper-x-notify-system.php:165
+#: inc/libraries/class-newspaper-x-notify-system.php:173
+msgid "Install: WordPress Importer"
 msgstr ""
 
-#: inc/theme-setup.php:101
-msgid "Set front page to static"
+#: inc/libraries/class-newspaper-x-notify-system.php:170
+msgid "Activate: WordPress Importer"
 msgstr ""
 
-#: inc/theme-setup.php:102
-msgid ""
-"If you just installed Newspaper X, head over to Settings -> Reading , Front "
-"page displays and select \"Static Page\". You can start building your "
-"homepage by adding theme's built-in widgets in the Content Area sidebars."
+#: inc/libraries/class-newspaper-x-notify-system.php:182
+#: inc/libraries/class-newspaper-x-notify-system.php:190
+msgid "Please install the WordPress Importer to create the demo content."
 msgstr ""
 
-#: inc/widgets/posts_a/class-widget-newspaper-x-posts_a.php:11
-msgid "Newspaper X - Posts Layout A"
+#: inc/libraries/class-newspaper-x-notify-system.php:187
+msgid "Please activate the WordPress Importer to create the demo content."
 msgstr ""
 
-#: inc/widgets/posts_a/class-widget-newspaper-x-posts_a.php:13
-#: inc/widgets/posts_b/class-widget-newspaper-x-posts_b.php:13
-#: inc/widgets/posts_c/class-widget-newspaper-x-posts_c.php:13
-msgid ""
-"Layout consists of a featured post thumbnail, followed by a handful of "
-"posts that are smaller in size. Perfect for emphasising important news."
+#: inc/libraries/class-newspaper-x-notify-system.php:196
+#: inc/libraries/class-newspaper-x-notify-system.php:204
+msgid "Please install the WordPress widget importer to create the demo content"
 msgstr ""
 
-#: inc/widgets/posts_a/class-widget-newspaper-x-posts_a.php:54
-#: inc/widgets/posts_b/class-widget-newspaper-x-posts_b.php:54
-#: inc/widgets/posts_c/class-widget-newspaper-x-posts_c.php:54
+#: inc/libraries/class-newspaper-x-notify-system.php:201
+msgid "Please activate the WordPress Widget Importer to create the demo content."
+msgstr ""
+
+#. translators: %s: the name of a social network or contact method.
+#: inc/libraries/class-newspaper-x-profile-fields.php:88
+#, php-format
+msgid "%s profile"
+msgstr ""
+
+#: inc/libraries/class-newspaper-x-related-posts.php:134
+msgid "Related posts "
+msgstr ""
+
+#: inc/libraries/class-newspaper-x-sidebars.php:46
+msgid "Blog Sidebar"
+msgstr ""
+
+#: inc/libraries/class-newspaper-x-sidebars.php:47
+msgid "This is the blog sidebar. If you've set a posts page under Settings -> Reading, that's where your sidebar will be showing up"
+msgstr ""
+
+#: inc/libraries/class-newspaper-x-sidebars.php:55
+msgid "Homepage - Header area"
+msgstr ""
+
+#: inc/libraries/class-newspaper-x-sidebars.php:63
+msgid "Homepage - Content area"
+msgstr ""
+
+#: inc/libraries/class-newspaper-x-sidebars.php:64
+msgid "The sidebar holds the entire homepage content."
+msgstr ""
+
+#: inc/libraries/class-newspaper-x-sidebars.php:72
+msgid "Homepage - After Content area"
+msgstr ""
+
+#: inc/libraries/class-newspaper-x-sidebars.php:73
+msgid "The sidebar holds homepage content."
+msgstr ""
+
+#: inc/libraries/class-newspaper-x-sidebars.php:81
+msgid "Homepage - Sidebar"
+msgstr ""
+
+#: inc/libraries/class-newspaper-x-sidebars.php:89
+msgid "Footer 1"
+msgstr ""
+
+#: inc/libraries/class-newspaper-x-sidebars.php:90
+#: inc/libraries/class-newspaper-x-sidebars.php:99
+#: inc/libraries/class-newspaper-x-sidebars.php:108
+#: inc/libraries/class-newspaper-x-sidebars.php:117
+msgid "This is your footer sidebar. By default, we've defined a maximum of 4 sidebars but if you want to use less make sure you change the settings in: Footer -> Footer columns."
+msgstr ""
+
+#: inc/libraries/class-newspaper-x-sidebars.php:98
+msgid "Footer 2"
+msgstr ""
+
+#: inc/libraries/class-newspaper-x-sidebars.php:107
+msgid "Footer 3"
+msgstr ""
+
+#: inc/libraries/class-newspaper-x-sidebars.php:116
+msgid "Footer 4"
+msgstr ""
+
+#: inc/libraries/class-newspaper-x-sidebars.php:125
+msgid "After Footer"
+msgstr ""
+
+#: inc/libraries/class-newspaper-x-sidebars.php:126
+msgid "This is a footer sidebar."
+msgstr ""
+
+#: inc/libraries/welcome-screen/class-newspaper-x-welcome-screen.php:140
+#, php-format
+msgid "Welcome! Thank you for choosing Newspaper X! To fully take advantage of the best our theme can offer please make sure you visit our %swelcome page%s."
+msgstr ""
+
+#: inc/libraries/welcome-screen/class-newspaper-x-welcome-screen.php:142
+msgid "Get started with Newspaper X"
+msgstr ""
+
+#: inc/libraries/welcome-screen/class-newspaper-x-welcome-screen.php:162
+#: inc/libraries/welcome-screen/sections/actions-required.php:82
+msgid "Hooray! There are no required actions for you right now."
+msgstr ""
+
+#: inc/libraries/welcome-screen/class-newspaper-x-welcome-screen.php:181
+msgid "View Theme Info"
+msgstr ""
+
+#: inc/libraries/welcome-screen/class-newspaper-x-welcome-screen.php:478
+msgid "Welcome to Newspaper X! - Version "
+msgstr ""
+
+#: inc/libraries/welcome-screen/class-newspaper-x-welcome-screen.php:481
+msgid "Newspaper X is now installed and ready to use! Get ready to build something beautiful. We hope you enjoy it! We want to make sure you have the best experience using Newspaper X and that is why we gathered here all the necessary information for you. We hope you will enjoy using Newspaper X, as much as we enjoy creating great products."
+msgstr ""
+
+#: inc/libraries/welcome-screen/class-newspaper-x-welcome-screen.php:488
+msgid "Getting Started"
+msgstr ""
+
+#: inc/libraries/welcome-screen/class-newspaper-x-welcome-screen.php:490
+msgid "Recommended Actions"
+msgstr ""
+
+#: inc/libraries/welcome-screen/class-newspaper-x-welcome-screen.php:493
+msgid "Recommended Plugins"
+msgstr ""
+
+#: inc/libraries/welcome-screen/class-newspaper-x-welcome-screen.php:495
+msgid "Support"
+msgstr ""
+
+#: inc/libraries/welcome-screen/sections/actions-required.php:54
+#: inc/libraries/welcome-screen/sections/recommended-plugins.php:35
+msgid "Install"
+msgstr ""
+
+#: inc/libraries/welcome-screen/sections/actions-required.php:58
+#: inc/libraries/welcome-screen/sections/recommended-plugins.php:39
+msgid "Activate"
+msgstr ""
+
+#: inc/libraries/welcome-screen/sections/actions-required.php:62
+#: inc/libraries/welcome-screen/sections/recommended-plugins.php:43
+msgid "Deactivate"
+msgstr ""
+
+#: inc/libraries/welcome-screen/sections/getting-started.php:11
+msgid "Step 1 - Implement recommended actions"
+msgstr ""
+
+#: inc/libraries/welcome-screen/sections/getting-started.php:12
+msgid "We've compiled a list of steps for you, to take make sure the experience you'll have using one of our products is very easy to follow."
+msgstr ""
+
+#: inc/libraries/welcome-screen/sections/getting-started.php:15
+msgid "No recommended actions left to perform"
+msgstr ""
+
+#: inc/libraries/welcome-screen/sections/getting-started.php:18
+msgid "Check recommended actions"
+msgstr ""
+
+#: inc/libraries/welcome-screen/sections/getting-started.php:24
+msgid "Step 2 - Check our documentation"
+msgstr ""
+
+#: inc/libraries/welcome-screen/sections/getting-started.php:25
+msgid "Even if you're a long-time WordPress user, we still believe you should give our documentation a very quick Read."
+msgstr ""
+
+#: inc/libraries/welcome-screen/sections/getting-started.php:28
+msgid "Full documentation"
+msgstr ""
+
+#: inc/libraries/welcome-screen/sections/getting-started.php:33
+msgid "Step 3 - Customize everything"
+msgstr ""
+
+#: inc/libraries/welcome-screen/sections/getting-started.php:34
+msgid "Using the WordPress Customizer you can easily customize every aspect of the theme."
+msgstr ""
+
+#: inc/libraries/welcome-screen/sections/getting-started.php:36
+msgid "Go to Customizer"
+msgstr ""
+
+#: inc/libraries/welcome-screen/sections/recommended-plugins.php:50
+msgid "Recommended"
+msgstr ""
+
+#: inc/libraries/welcome-screen/sections/recommended-plugins.php:54
+msgid "Version:"
+msgstr ""
+
+#: inc/libraries/welcome-screen/sections/recommended-plugins.php:65
+msgid "Active:"
+msgstr ""
+
+#: inc/libraries/welcome-screen/sections/support.php:3
+#: inc/libraries/welcome-screen/sections/support.php:8
+msgid "Contact Support"
+msgstr ""
+
+#: inc/libraries/welcome-screen/sections/support.php:5
+msgid "We offer excellent support through our advanced ticketing system. Make sure to register your purchase before contacting support!"
+msgstr ""
+
+#: inc/libraries/welcome-screen/sections/support.php:13
+msgid "Documentation"
+msgstr ""
+
+#: inc/libraries/welcome-screen/sections/support.php:15
+msgid "This is the place to go to reference different aspects of the theme. Our online documentation is an incredible resource for learning the ins and outs of using Newspaper X."
+msgstr ""
+
+#: inc/libraries/welcome-screen/sections/support.php:19
+msgid "See our full documentation"
+msgstr ""
+
+#: inc/libraries/welcome-screen/sections/support.php:24
+msgid "Changelog"
+msgstr ""
+
+#: inc/libraries/welcome-screen/sections/support.php:26
+msgid "Want to get the gist on the latest theme changes? Just consult our changelog below to get a taste of the recent fixes and features implemented."
+msgstr ""
+
+#: inc/libraries/welcome-screen/sections/support.php:29
+msgid "See changelog"
+msgstr ""
+
+#: inc/libraries/widgets/widget-newspaper-x-banner/class-widget-newspaper-x-banner.php:13
+msgid "Newspaper X Banner"
+msgstr ""
+
+#: inc/libraries/widgets/widget-newspaper-x-banner/class-widget-newspaper-x-banner.php:15
+msgid "Newspaper X Banners"
+msgstr ""
+
+#: inc/libraries/widgets/widget-newspaper-x-banner/class-widget-newspaper-x-banner.php:88
+msgid "Banner Image"
+msgstr ""
+
+#: inc/libraries/widgets/widget-newspaper-x-banner/class-widget-newspaper-x-banner.php:99
+msgid "Choose Image"
+msgstr ""
+
+#: inc/libraries/widgets/widget-newspaper-x-banner/class-widget-newspaper-x-banner.php:104
+msgid "Banner URL:"
+msgstr ""
+
+#: inc/libraries/widgets/widget-newspaper-x-contact-us/class-widget-newspaper-x-contact-us.php:11
+#: inc/libraries/widgets/widget-newspaper-x-contact-us/class-widget-newspaper-x-contact-us.php:13
+msgid "Newspaper X - Contact"
+msgstr ""
+
+#: inc/libraries/widgets/widget-newspaper-x-contact-us/class-widget-newspaper-x-contact-us.php:29
+#: inc/libraries/widgets/widget-newspaper-x-contact-us/class-widget-newspaper-x-contact-us.php:68
+msgid "Contact"
+msgstr ""
+
+#: inc/libraries/widgets/widget-newspaper-x-contact-us/class-widget-newspaper-x-contact-us.php:80
+#: inc/libraries/widgets/widget-newspaper-x-header-module/class-widget-newspaper-x-header-module.php:37
+#: inc/libraries/widgets/widget-newspaper-x-posts-a/class-widget-newspaper-x-posts-a.php:50
+#: inc/libraries/widgets/widget-newspaper-x-posts-b/class-widget-newspaper-x-posts-b.php:50
+#: inc/libraries/widgets/widget-newspaper-x-posts-c/class-widget-newspaper-x-posts-c.php:49
+#: inc/libraries/widgets/widget-newspaper-x-posts-d/class-widget-newspaper-x-posts-d.php:35
 msgid "Title"
 msgstr ""
 
-#: inc/widgets/posts_a/class-widget-newspaper-x-posts_a.php:61
-#: inc/widgets/posts_b/class-widget-newspaper-x-posts_b.php:61
-#: inc/widgets/posts_c/class-widget-newspaper-x-posts_c.php:61
+#: inc/libraries/widgets/widget-newspaper-x-contact-us/class-widget-newspaper-x-contact-us.php:86
+msgid "Phone"
+msgstr ""
+
+#: inc/libraries/widgets/widget-newspaper-x-contact-us/class-widget-newspaper-x-contact-us.php:98
+msgid "Address"
+msgstr ""
+
+#: inc/libraries/widgets/widget-newspaper-x-contact-us/class-widget-newspaper-x-contact-us.php:105
+msgid "Social Menu:"
+msgstr ""
+
+#: inc/libraries/widgets/widget-newspaper-x-contact-us/class-widget-newspaper-x-contact-us.php:107
+msgid "&mdash; Select &mdash;"
+msgstr ""
+
+#: inc/libraries/widgets/widget-newspaper-x-contact-us/layout/default.php:7
+msgid "Phone:"
+msgstr ""
+
+#: inc/libraries/widgets/widget-newspaper-x-contact-us/layout/default.php:10
+msgid "Email:"
+msgstr ""
+
+#: inc/libraries/widgets/widget-newspaper-x-contact-us/layout/default.php:13
+msgid "Address:"
+msgstr ""
+
+#: inc/libraries/widgets/widget-newspaper-x-header-module/class-widget-newspaper-x-header-module.php:15
+msgid "Newspaper X - Header Module"
+msgstr ""
+
+#: inc/libraries/widgets/widget-newspaper-x-header-module/class-widget-newspaper-x-header-module.php:17
+msgid "Header module."
+msgstr ""
+
+#: inc/libraries/widgets/widget-newspaper-x-header-module/class-widget-newspaper-x-header-module.php:44
+#: inc/libraries/widgets/widget-newspaper-x-posts-a/class-widget-newspaper-x-posts-a.php:57
+#: inc/libraries/widgets/widget-newspaper-x-posts-b/class-widget-newspaper-x-posts-b.php:57
+#: inc/libraries/widgets/widget-newspaper-x-posts-c/class-widget-newspaper-x-posts-c.php:56
+#: inc/libraries/widgets/widget-newspaper-x-posts-d/class-widget-newspaper-x-posts-d.php:42
 msgid "Category"
 msgstr ""
 
-#: inc/widgets/posts_a/class-widget-newspaper-x-posts_a.php:66
-#: inc/widgets/posts_b/class-widget-newspaper-x-posts_b.php:66
-#: inc/widgets/posts_c/class-widget-newspaper-x-posts_c.php:66
+#: inc/libraries/widgets/widget-newspaper-x-header-module/class-widget-newspaper-x-header-module.php:49
+#: inc/libraries/widgets/widget-newspaper-x-posts-a/class-widget-newspaper-x-posts-a.php:62
+#: inc/libraries/widgets/widget-newspaper-x-posts-b/class-widget-newspaper-x-posts-b.php:62
+#: inc/libraries/widgets/widget-newspaper-x-posts-c/class-widget-newspaper-x-posts-c.php:61
+#: inc/libraries/widgets/widget-newspaper-x-posts-d/class-widget-newspaper-x-posts-d.php:47
 msgid "&ndash; Select a category &ndash;"
 msgstr ""
 
-#: inc/widgets/posts_a/class-widget-newspaper-x-posts_a.php:79
-#: inc/widgets/posts_b/class-widget-newspaper-x-posts_b.php:79
-#: inc/widgets/posts_c/class-widget-newspaper-x-posts_c.php:79
-msgid "Posts to Show"
+#: inc/libraries/widgets/widget-newspaper-x-header-module/class-widget-newspaper-x-header-module.php:60
+#: inc/libraries/widgets/widget-newspaper-x-posts-a/class-widget-newspaper-x-posts-a.php:72
+#: inc/libraries/widgets/widget-newspaper-x-posts-b/class-widget-newspaper-x-posts-b.php:72
+#: inc/libraries/widgets/widget-newspaper-x-posts-c/class-widget-newspaper-x-posts-c.php:71
+#: inc/libraries/widgets/widget-newspaper-x-posts-d/class-widget-newspaper-x-posts-d.php:57
+msgid "Order"
 msgstr ""
 
-#: inc/widgets/posts_a/class-widget-newspaper-x-posts_a.php:116
-#: inc/widgets/posts_b/class-widget-newspaper-x-posts_b.php:116
-#: inc/widgets/posts_c/class-widget-newspaper-x-posts_c.php:116
-msgid "Show Date and Comments"
+#: inc/libraries/widgets/widget-newspaper-x-header-module/class-widget-newspaper-x-header-module.php:63
+#: inc/libraries/widgets/widget-newspaper-x-posts-a/class-widget-newspaper-x-posts-a.php:75
+#: inc/libraries/widgets/widget-newspaper-x-posts-b/class-widget-newspaper-x-posts-b.php:75
+#: inc/libraries/widgets/widget-newspaper-x-posts-c/class-widget-newspaper-x-posts-c.php:74
+#: inc/libraries/widgets/widget-newspaper-x-posts-d/class-widget-newspaper-x-posts-d.php:60
+msgid "Descending"
 msgstr ""
 
-#: inc/widgets/posts_a/class-widget-newspaper-x-posts_a.php:253
-#: inc/widgets/posts_b/class-widget-newspaper-x-posts_b.php:253
-#: inc/widgets/posts_c/class-widget-newspaper-x-posts_c.php:253
+#: inc/libraries/widgets/widget-newspaper-x-header-module/class-widget-newspaper-x-header-module.php:64
+#: inc/libraries/widgets/widget-newspaper-x-posts-a/class-widget-newspaper-x-posts-a.php:76
+#: inc/libraries/widgets/widget-newspaper-x-posts-b/class-widget-newspaper-x-posts-b.php:76
+#: inc/libraries/widgets/widget-newspaper-x-posts-c/class-widget-newspaper-x-posts-c.php:75
+#: inc/libraries/widgets/widget-newspaper-x-posts-d/class-widget-newspaper-x-posts-d.php:61
+msgid "Ascending"
+msgstr ""
+
+#: inc/libraries/widgets/widget-newspaper-x-header-module/class-widget-newspaper-x-header-module.php:65
+#: inc/libraries/widgets/widget-newspaper-x-header-module/class-widget-newspaper-x-header-module.php:76
+#: inc/libraries/widgets/widget-newspaper-x-posts-a/class-widget-newspaper-x-posts-a.php:77
+#: inc/libraries/widgets/widget-newspaper-x-posts-b/class-widget-newspaper-x-posts-b.php:77
+#: inc/libraries/widgets/widget-newspaper-x-posts-c/class-widget-newspaper-x-posts-c.php:76
+#: inc/libraries/widgets/widget-newspaper-x-posts-d/class-widget-newspaper-x-posts-d.php:62
+msgid "Random"
+msgstr ""
+
+#: inc/libraries/widgets/widget-newspaper-x-header-module/class-widget-newspaper-x-header-module.php:70
+msgid "Order by"
+msgstr ""
+
+#: inc/libraries/widgets/widget-newspaper-x-header-module/class-widget-newspaper-x-header-module.php:73
+msgid "By date"
+msgstr ""
+
+#: inc/libraries/widgets/widget-newspaper-x-header-module/class-widget-newspaper-x-header-module.php:74
+msgid "By title"
+msgstr ""
+
+#: inc/libraries/widgets/widget-newspaper-x-header-module/class-widget-newspaper-x-header-module.php:75
+msgid "By comments"
+msgstr ""
+
+#: inc/libraries/widgets/widget-newspaper-x-header-module/class-widget-newspaper-x-header-module.php:151
+#: inc/libraries/widgets/widget-newspaper-x-posts-a/class-widget-newspaper-x-posts-a.php:273
+#: inc/libraries/widgets/widget-newspaper-x-posts-b/class-widget-newspaper-x-posts-b.php:262
+#: inc/libraries/widgets/widget-newspaper-x-posts-c/class-widget-newspaper-x-posts-c.php:253
+#: inc/libraries/widgets/widget-newspaper-x-posts-d/class-widget-newspaper-x-posts-d.php:262
+#: inc/libraries/widgets/widget-newspaper-x-posts-d/layouts/default.php:38
+#: inc/libraries/widgets/widget-newspaper-x-posts-d/layouts/default.php:44
 msgid "Please configure your widget"
 msgstr ""
 
-#: inc/widgets/posts_b/class-widget-newspaper-x-posts_b.php:11
+#: inc/libraries/widgets/widget-newspaper-x-posts-a/class-widget-newspaper-x-posts-a.php:8
+msgid "Newspaper X - Posts Layout A"
+msgstr ""
+
+#: inc/libraries/widgets/widget-newspaper-x-posts-a/class-widget-newspaper-x-posts-a.php:10
+#: inc/libraries/widgets/widget-newspaper-x-posts-b/class-widget-newspaper-x-posts-b.php:10
+#: inc/libraries/widgets/widget-newspaper-x-posts-c/class-widget-newspaper-x-posts-c.php:10
+#: inc/libraries/widgets/widget-newspaper-x-posts-d/class-widget-newspaper-x-posts-d.php:10
+msgid "Layout consists of a featured post thumbnail, followed by a handful of posts that are smaller in size. Perfect for emphasising important news."
+msgstr ""
+
+#: inc/libraries/widgets/widget-newspaper-x-posts-a/class-widget-newspaper-x-posts-a.php:83
+#: inc/libraries/widgets/widget-newspaper-x-posts-b/class-widget-newspaper-x-posts-b.php:91
+#: inc/libraries/widgets/widget-newspaper-x-posts-c/class-widget-newspaper-x-posts-c.php:83
+#: inc/libraries/widgets/widget-newspaper-x-posts-d/class-widget-newspaper-x-posts-d.php:79
+msgid "Posts to Show"
+msgstr ""
+
+#: inc/libraries/widgets/widget-newspaper-x-posts-a/class-widget-newspaper-x-posts-a.php:94
+#: inc/libraries/widgets/widget-newspaper-x-posts-d/class-widget-newspaper-x-posts-d.php:91
+msgid "Posts offset"
+msgstr ""
+
+#: inc/libraries/widgets/widget-newspaper-x-posts-a/class-widget-newspaper-x-posts-a.php:107
+#: inc/libraries/widgets/widget-newspaper-x-posts-b/class-widget-newspaper-x-posts-b.php:102
+#: inc/libraries/widgets/widget-newspaper-x-posts-c/class-widget-newspaper-x-posts-c.php:94
+#: inc/libraries/widgets/widget-newspaper-x-posts-d/class-widget-newspaper-x-posts-d.php:104
+msgid "Show Date and Comments"
+msgstr ""
+
+#: inc/libraries/widgets/widget-newspaper-x-posts-b/class-widget-newspaper-x-posts-b.php:8
 msgid "Newspaper X - Posts Layout B"
 msgstr ""
 
-#: inc/widgets/posts_c/class-widget-newspaper-x-posts_c.php:11
+#: inc/libraries/widgets/widget-newspaper-x-posts-b/class-widget-newspaper-x-posts-b.php:81
+#: inc/libraries/widgets/widget-newspaper-x-posts-d/class-widget-newspaper-x-posts-d.php:69
+msgid "Number of columns"
+msgstr ""
+
+#: inc/libraries/widgets/widget-newspaper-x-posts-b/class-widget-newspaper-x-posts-b.php:84
+#: inc/libraries/widgets/widget-newspaper-x-posts-d/class-widget-newspaper-x-posts-d.php:73
+msgid "3"
+msgstr ""
+
+#: inc/libraries/widgets/widget-newspaper-x-posts-b/class-widget-newspaper-x-posts-b.php:85
+msgid "4"
+msgstr ""
+
+#: inc/libraries/widgets/widget-newspaper-x-posts-c/class-widget-newspaper-x-posts-c.php:8
 msgid "Newspaper X - Posts Layout C"
 msgstr ""
 
-#: search.php:33
+#: inc/libraries/widgets/widget-newspaper-x-posts-d/class-widget-newspaper-x-posts-d.php:8
+msgid "Newspaper X - Posts Layout D"
+msgstr ""
+
+#: inc/libraries/widgets/widget-newspaper-x-posts-d/class-widget-newspaper-x-posts-d.php:72
+msgid "2"
+msgstr ""
+
+#: search.php:23
+#, php-format
 msgid "Search Results for: %s"
 msgstr ""
 
-#: searchform.php:3 template-parts/top-header.php:58
+#: searchform.php:4
 msgid "Search for:"
 msgstr ""
 
-#: searchform.php:4
-msgid "Search ..."
+#: searchform.php:5
+msgid "Search..."
 msgstr ""
 
-#: searchform.php:7
+#: searchform.php:8
 msgid "Search  "
 msgstr ""
 
@@ -693,107 +854,23 @@ msgid "Nothing Found"
 msgstr ""
 
 #: template-parts/content-none.php:21
+#, php-format
 msgid "Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
 msgstr ""
 
 #: template-parts/content-none.php:25
-msgid ""
-"Sorry, but nothing matched your search terms. Please try again with some "
-"different keywords."
+msgid "Sorry, but nothing matched your search terms. Please try again with some different keywords."
 msgstr ""
 
 #: template-parts/content-none.php:31
-msgid ""
-"It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps "
-"searching can help."
+msgid "It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps searching can help."
 msgstr ""
 
-#: template-parts/content-page.php:92 template-parts/content.php:97
+#: template-parts/content-page.php:88
+#: template-parts/content.php:72
 msgid "Read More"
 msgstr ""
 
-#: template-parts/news-ticker.php:27
+#: template-parts/news-ticker.php:29
 msgid "Latest News"
-msgstr ""
-
-#: template-parts/top-header.php:62
-msgid "Type the search term"
-msgstr ""
-
-#. Theme Name of the plugin/theme
-msgid "Newspaper X"
-msgstr ""
-
-#. Theme URI of the plugin/theme
-msgid "https://colorlib.com/wp/themes/newspaper-x/"
-msgstr ""
-
-#. Description of the plugin/theme
-msgid ""
-"When it comes to WordPress themes for magazines, users have certain "
-"expectations. The perfect theme should be fast, easy to customize, secure, "
-"and eye-grabbing. Clean but dazzling, Newspaper X meets even the highest "
-"demands. If you were looking for a news theme to help you create a unique "
-"and recognizable brand image, look no more."
-msgstr ""
-
-#. Author of the plugin/theme
-msgid "Colorlib"
-msgstr ""
-
-#. Author URI of the plugin/theme
-msgid "https://colorlib.com"
-msgstr ""
-
-#: inc/showcase.php:53
-#: inc/showcase.php:92
-msgid "Share your site with Colorlib"
-msgstr ""
-
-#: inc/showcase.php:54
-msgid "Share your site"
-msgstr ""
-
-#: inc/showcase.php:94
-msgid "Show us what you built"
-msgstr ""
-
-#: inc/showcase.php:96
-msgid "Sharing is available for public HTTPS production sites."
-msgstr ""
-
-#: inc/showcase.php:111
-msgid "Sharing is optional. Only the Colorlib team can review your submission. WordPress sends nothing automatically."
-msgstr ""
-
-#: inc/showcase.php:112
-msgid "Website"
-msgstr ""
-
-#: inc/showcase.php:113
-msgid "Theme"
-msgstr ""
-
-#: inc/showcase.php:114
-msgid "Copy the private code and paste it into the Colorlib form to submit your site, check its status or withdraw. Only paste it on updates.colorlib.com."
-msgstr ""
-
-#: inc/showcase.php:115
-msgid "Private code"
-msgstr ""
-
-#: inc/showcase.php:117
-msgid "Copy private code"
-msgstr ""
-
-#: inc/showcase.php:118
-msgid "Copied."
-msgstr ""
-
-#: inc/showcase.php:119
-msgid "Open Colorlib form in a new tab"
-msgstr ""
-
-#: inc/showcase.php:120
-msgid "The code includes your homepage, theme and private credentials for managing your submission. Keep a safe copy before changing your theme, site address or WordPress security keys."
 msgstr ""

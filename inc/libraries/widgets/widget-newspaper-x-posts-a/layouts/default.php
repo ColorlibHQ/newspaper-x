@@ -43,7 +43,7 @@ if ( $posts->have_posts() ): ?>
                                 <div class="newspaper-x-post-info">
                                     <h6>
                                         <a href="<?php echo esc_url( get_permalink() ) ?>">
-                                            <?php echo wp_trim_words( get_the_title(), 6 ); ?>
+                                            <?php echo esc_html( wp_trim_words( get_the_title(), 6 ) ); ?>
                                         </a>
                                     </h6>
                                     <span class="newspaper-x-category">
@@ -57,7 +57,7 @@ if ( $posts->have_posts() ): ?>
 
                             <?php
                             if ( fmod( $i, (int) 4 ) == 0 && $i != (int) $posts->post_count ) {
-                                echo '<ul></div><div class="newspaper-x-recent-posts newspapper-spacer"><ul>';
+                                echo '</ul></div><div class="newspaper-x-recent-posts newspapper-spacer"><ul>';
                             } elseif ( $i == (int) $posts->post_count ) {
                                 continue;
                             }

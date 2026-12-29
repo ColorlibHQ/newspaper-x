@@ -4,9 +4,9 @@ Contributors: puikinsh
 Tags: translation-ready, custom-background, theme-options, custom-menu, post-formats, threaded-comments
 
 Requires at least: 5.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.4.3
+Stable tag: 1.4.4
 
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -28,10 +28,11 @@ Theme can be translated directly on https://translate.wordpress.org/projects/wp-
 
 == Changelog ==
 
-= 1.4.3 =
-* Add Appearance → Share your site. Administrators can use a private code on the Colorlib form to submit, check or withdraw their site. WordPress sends nothing automatically.
+= 1.4.4 =
+* Fix author links in news widgets and keep sticky posts from repeating across modules.
+* Reduce database work for widgets and restore the current post after the ticker and related stories.
 
-* See [changelog.txt](https://github.com/MachoThemes/newspaper-x/blob/master/changelog.txt) for previous versions.
+* See the bundled changelog.txt for previous versions.
 
 == Credits ==
 

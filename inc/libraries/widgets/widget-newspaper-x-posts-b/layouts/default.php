@@ -38,13 +38,13 @@ if ( $posts->have_posts() ): ?>
                     </div>
                     <div class="newspaper-x-title">
                         <h4>
-                            <a href="<?php echo get_the_permalink(); ?>"><?php echo wp_trim_words( get_the_title(), 8 ); ?></a>
+                            <a href="<?php echo esc_url( get_the_permalink() ); ?>"><?php echo esc_html( wp_trim_words( get_the_title(), 8 ) ); ?></a>
                         </h4>
                     </div>
 
                     <?php if ( $instance['show_date'] ): ?>
                         <span class="newspaper-x-author">
-                            <a href="/author/<?php echo the_author_meta( 'nickname'); ?> "><?php echo esc_html( get_the_author()); ?></a> 
+                            <a href="<?php echo esc_url( get_author_posts_url( get_the_author_meta( 'ID' ) ) ); ?>"><?php echo esc_html( get_the_author() ); ?></a>
                         </span>
                         <span class="newspaper-x-date"><?php echo esc_html( get_the_date() ) ?></span>
                     <?php endif; ?>

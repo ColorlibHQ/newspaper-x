@@ -86,21 +86,21 @@ class Newspaper_X_Related_Posts {
 			return $related_postquery;
 		}
 
+		$categories = wp_get_post_categories( $post_id );
+		if ( empty( $categories ) || is_wp_error( $categories ) ) {
+			return $related_postquery;
+		}
+
 		$args = wp_parse_args( $args, array(
-			'category__in'        => wp_get_post_categories( $post_id ),
+			'category__in'        => $categories,
+			'no_found_rows'       => true,
 			'ignore_sticky_posts' => 0,
 			'posts_per_page'      => $number_posts,
 			'post__not_in'        => array( $post_id ),
 //				'meta_key'            => '_thumbnail_id',
 		) );
 
-		$related_postquery = new WP_Query( $args );
-
-		// reset post query
-		wp_reset_postdata();
-		wp_reset_query();
-
-		return $related_postquery;
+		return new WP_Query( $args );
 	}
 
 	/**
@@ -147,7 +147,7 @@ class Newspaper_X_Related_Posts {
 
 		echo sprintf( '<div class="owlCarousel owl-carousel owl-theme" data-slider-id="%s" id="owlCarousel-%s" 
 			data-slider-items="%s" 
-			data-slider-speed="400" data-slider-auto-play="%s" data-slider-navigation="false">', get_the_ID(), get_the_ID(), $limit, $auto_play );
+			data-slider-speed="400" data-slider-auto-play="%s" data-slider-navigation="false">', absint( get_the_ID() ), absint( get_the_ID() ), absint( $limit ), esc_attr( $auto_play ) );
 
 		// Loop through related posts
 		while ( $related_posts->have_posts() ) {
@@ -164,7 +164,7 @@ class Newspaper_X_Related_Posts {
 				echo '<div class="newspaper-x-related-post-title">';
 
 				# Post Title
-				echo '<a href="' . esc_url( get_the_permalink() ) . '">' . wp_trim_words( get_the_title(), 5 ) .
+				echo '<a href="' . esc_url( get_the_permalink() ) . '">' . esc_html( wp_trim_words( get_the_title(), 5 ) ) .
 				     '</a>';
 
 				echo '</div>';

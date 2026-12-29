@@ -43,7 +43,7 @@ if ( $posts->have_posts() ): ?>
                     </div>
                     <div class="newspaper-x-title">
                         <h4>
-                            <a href="<?php echo get_the_permalink(); ?>"><?php echo wp_trim_words( get_the_title(), 8 ); ?></a>
+                            <a href="<?php echo esc_url( get_the_permalink() ); ?>"><?php echo esc_html( wp_trim_words( get_the_title(), 8 ) ); ?></a>
                         </h4>
                     </div>
 

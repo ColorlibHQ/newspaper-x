@@ -8,15 +8,15 @@
  */
 
 $args = array(
-	'numberposts' => 10,
-	'orderby'     => 'date',
-	'order'       => 'DESC',
-	'post_type'   => 'post',
-	'post_status' => 'publish',
+	'posts_per_page' => 10,
+	'no_found_rows'  => true,
+	'orderby'        => 'date',
+	'order'          => 'DESC',
+	'post_type'      => 'post',
+	'post_status'    => 'publish',
 );
 
 $frontpage_header = new WP_Query( $args );
-wp_reset_postdata();
 
 if ( $frontpage_header->have_posts() ): $i = 0; ?>
 <!-- News Ticker Module -->
@@ -36,4 +36,4 @@ if ( $frontpage_header->have_posts() ): $i = 0; ?>
         <?php endwhile; ?>
     </ul>
 </section>
-<?php endif; ?>
+<?php wp_reset_postdata(); endif; ?>

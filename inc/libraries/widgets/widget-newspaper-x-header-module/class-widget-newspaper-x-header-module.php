@@ -105,7 +105,8 @@ class Widget_Newspaper_X_Header_Module extends WP_Widget {
 		$idObj = get_category_by_slug( $args['category'] );
 
 		$atts = array(
-			'posts_per_page' => 3
+			'posts_per_page' => 3,
+			'no_found_rows'  => true,
 		);
 
 		$atts['order']   = $args['order'];
@@ -121,11 +122,7 @@ class Widget_Newspaper_X_Header_Module extends WP_Widget {
 			$atts['cat'] = $id;
 		}
 
-		$posts = new WP_Query( $atts );
-
-		wp_reset_postdata();
-
-		return $posts;
+		return new WP_Query( $atts );
 	}
 
 	/**
@@ -149,6 +146,7 @@ class Widget_Newspaper_X_Header_Module extends WP_Widget {
 
 		if ( file_exists( $filepath ) ) {
 			include $filepath;
+			wp_reset_postdata();
 		} else {
 			esc_html_e( 'Please configure your widget', 'newspaper-x' );
 		}

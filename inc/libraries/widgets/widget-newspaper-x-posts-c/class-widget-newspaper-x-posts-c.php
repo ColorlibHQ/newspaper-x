@@ -133,6 +133,7 @@ class Widget_Newspaper_X_Posts_C extends WP_Widget {
          */
         $atts = array(
             'posts_per_page' => $args['show_post'],
+            'no_found_rows'  => true,
         );
 
         /**
@@ -140,6 +141,7 @@ class Widget_Newspaper_X_Posts_C extends WP_Widget {
          */
         $sticky_atts = array(
             'posts_per_page' => $args['show_post'],
+            'no_found_rows'  => true,
             'post__in'       => get_option( 'sticky_posts' ),
         );
         if($args['order'] == 'rand' ){
@@ -161,9 +163,11 @@ class Widget_Newspaper_X_Posts_C extends WP_Widget {
             $sticky_atts['cat'] = $id;
         }
 
-        /**
-         * Initiate WP Query for the sticky posts
-         */
+        // An empty post__in returns all posts. Skip the redundant sticky query.
+        if ( empty( $sticky_atts['post__in'] ) ) {
+            return new WP_Query( $atts );
+        }
+
         $sticky          = new WP_Query( $sticky_atts );
         $sticky_post_ids = array();
 
@@ -175,7 +179,6 @@ class Widget_Newspaper_X_Posts_C extends WP_Widget {
                 $sticky_post_ids[] = $post->ID;
             }
         }
-        wp_reset_postdata();
 
         /**
          * Run the normal query
